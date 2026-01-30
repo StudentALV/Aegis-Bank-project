@@ -1,0 +1,72 @@
+body{
+    display: flex;
+    background-color: azure;
+}
+
+header{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    gap: 65%;
+}
+
+
+.burger_button{
+    
+}
+
+.header_logo{
+ margin-left: auto;
+}
+
+
+.hero_title{
+    display: flex;
+    flex-direction:column ;
+}
+
+.hero_subtitle{
+    display: flex;
+    padding-left: 12%;
+    padding-right: 12%;
+}
+
+.login_connect{
+  display:inline-block;
+  padding: 0,5rem 1rem;               
+  border-radius: 12px;              
+  font-weight: 600;
+  font-size: 1.125rem;              
+  text-align: center;
+  text-decoration: none;
+  border: 3px solid;                 
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 140px;               
+}   
+
+.signup_connect{
+    display: inline-block;
+  padding: 0,5rem 1rem;               
+  border-radius: 12px;               
+  font-weight: 600;
+  font-size: 1.125rem;              
+  text-align: center;
+  text-decoration: none;
+  border: 3px solid;                
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 140px;                 
+}
+
+.card{
+    display: flex;
+     padding-left: 12%;
+    padding-right: 12%;
+}
+.mobile-icons{
+    display: flex;
+    flex-direction: row;
+    gap: 50 px;
+     
+}
